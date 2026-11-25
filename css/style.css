@@ -58,11 +58,6 @@ p {
     object-fit: cover;
     border-radius: 18px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-    transition: 0.25s ease, 0.25s ease;
-}
-.galeria img:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
 }
 .cards {
     display: flex;
@@ -91,13 +86,15 @@ p {
 }
 .horari-table {
     border-collapse: collapse;
-    width: 65%;
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto 0 0;
 }
 .horari-table th, 
 .horari-table td {
-    border: 2px solid #808080;
-    padding: 10px;
-    font-size: 12px;
+    border: 1px solid #808080;
+    padding: 6px;
+    font-size: 11px;
 }
 .horari-table th {
     background-color: #f2f2f2;
@@ -129,5 +126,58 @@ p {
     white-space: normal;
 }
 
-
-
+.contacte {
+    box-sizing: border-box;
+    width: calc(100% - 40px);
+    max-width: 760px;
+    margin: 20px auto;
+    padding: 16px;
+}
+.contacte > h1 {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 12px;
+    padding: 0 28px;
+}
+.formulari-contacte {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 28px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    font-style: italic;
+}
+.camp-formulari {
+    margin-bottom: 14px;
+}
+.camp-formulari label {
+    display: block;
+    margin-bottom: 6px;
+}
+.camp-formulari input,
+.camp-formulari textarea {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #808080;
+    border-radius: 4px;
+    font: inherit;
+}
+.camp-formulari textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+.formulari-contacte button {
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #000000;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}

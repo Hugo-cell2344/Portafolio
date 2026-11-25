@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacta amb mi - Hugo Contreras</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Inici</a></li>
+            <li><a href="./Estudis.html">Estudis</a></li>
+            <li><a href="./Sobre_mi.html">Sobre mi</a></li>
+            <li><a href="./contacta.html">Contacta</a></li>
+        </ul>
+    </nav>
+
+    <main class="contacte">
+        <h1>Contacta amb mi</h1>
+        <form class="formulari-contacte" action="#" method="post">
+            <div class="camp-formulari">
+                <label for="nom">Nom complet</label>
+                <input id="nom" name="nom" type="text" placeholder="Escriu el teu nom..." required>
+            </div>
+            <div class="camp-formulari">
+                <label for="correu">Correu electrònic</label>
+                <input id="correu" name="correu" type="email" placeholder="Correu electrònic" required>
+            </div>
+            <div class="camp-formulari">
+                <label for="assumpte">Assumpte</label>
+                <input id="assumpte" name="assumpte" type="text" placeholder="Motiu del missatge..." required>
+            </div>
+            <div class="camp-formulari">
+                <label for="missatge">Missatge</label>
+                <textarea id="missatge" name="missatge" rows="3" placeholder="Escriu missatge..." required></textarea>
+            </div>
+            <button type="submit">Enviar missatge</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 Hugo Contreras</p>
+    </footer>
+</body>
+</html>
