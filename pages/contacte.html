@@ -3,39 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contacte — BitForge</title>
+  <title>Contacta'ns — BitForge</title>
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="../index.html">Bit<span>Forge</span></a>
-    <nav><a href="processadors.html">Processadors</a><a class="active" href="contacte.html">Contacta'ns</a><a class="cart-link" href="cistell.html">Cistell <b id="cart-count">0</b></a></nav>
+    <div class="topbar-main"><a class="brand" href="../index.html">Bit<span>Forge</span></a><a class="header-cart" href="cistell.html">Cistell (<span id="cart-count">3</span>)</a></div>
+    <nav><a href="processadors.html">Processadors</a><a class="active" href="contacte.html">Contacta'ns</a></nav>
   </header>
-
   <main>
     <section class="section contact-section">
-      <div>
-        <span class="eyebrow dark">Ajuda i suport</span>
-        <h1>Contacta'ns</h1>
-        <p class="subtitle left">Tens algun dubte sobre un producte? Escriu-nos i respondrà el nostre equip.</p>
-      </div>
+      <h1>Contacta'ns</h1>
+      <p class="contact-lead">Tens algun dubte sobre un producte o una comanda? Escriu-nos i et respondran en 24 hores.</p>
       <form class="contact-form" id="contact-form">
-        <h2>Les teves dades</h2>
-        <label>Nom i cognoms<input type="text" name="name" required></label>
-        <label>Correu electrònic<input type="email" name="email" required></label>
-        <label>Telèfon (opcional)<input type="tel" name="phone" placeholder="6 123 456 789"></label>
-        <h2>La teva consulta</h2>
-        <label>Motiu del contacte
-          <select name="reason"><option>Informació sobre un producte</option><option>Incidència amb una comanda</option><option>Enviaments i devolucions</option></select>
-        </label>
-        <label>Missatge<textarea name="message" required placeholder="Explica'ns en què podem ajudar-te..."></textarea></label>
-        <label class="checkbox"><input type="checkbox" required> Accepto la política de privacitat</label>
-        <button class="button product-button" type="submit">Enviar consulta</button>
+        <fieldset><legend>Les teves dades</legend>
+          <label>Nom i cognoms<input type="text" name="name" required></label>
+          <label>Correu electrònic<input type="email" name="email" required></label>
+          <label>Telèfon (opcional)<input type="tel" name="phone" placeholder="9 xifres"></label>
+        </fieldset>
+        <fieldset><legend>La teva consulta</legend>
+          <label>Motiu del contacte<select name="reason"><option>Tria un motiu</option><option>Informació sobre un producte</option><option>Incidència amb una comanda</option><option>Enviaments i devolucions</option></select></label>
+          <label>Número de comanda (opcional)<input type="text" name="order" placeholder="Per exemple: BF-12345"></label>
+          <div class="radio-label">Com prefereixes que et contestem?</div>
+          <div class="radio-row"><label><input type="radio" name="reply" value="correu" checked> Per correu</label><label><input type="radio" name="reply" value="telefon"> Per telèfon</label></div>
+          <label>Missatge<textarea name="message" required placeholder="Explica'ns en què podem ajudar..."></textarea></label>
+        </fieldset>
+        <label class="checkbox"><input type="checkbox" required> He llegit i accepto la política de privacitat.</label>
+        <div class="form-actions"><button type="reset" class="button secondary">Esborra-ho tot</button><button type="submit" class="button">Envia el missatge</button></div>
         <p id="form-status" class="form-status" role="status"></p>
       </form>
     </section>
   </main>
-
   <footer>© 2026 BitForge · Pàgina de pràctiques</footer>
   <script src="../js/store.js"></script>
 </body>
