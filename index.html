@@ -1,37 +1,45 @@
 <!DOCTYPE html>
 <html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hugo Contreras - Portfoli</title>
-    <link rel="stylesheet" href="./css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BitForge — Botiga virtual</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="./index.html">Inici</a></li>
-            <li><a href="pages/Estudis.html">Estudis</a></li>
-            <li><a href="pages/Sobre_mi.html">Sobre mi</a></li>
-            <li><a href="pages/contacta.html">Contacta</a></li>
-        </ul>
+  <header class="topbar">
+    <a class="brand" href="index.html">Bit<span>Forge</span></a>
+    <nav aria-label="Navegació principal">
+      <a href="pages/processadors.html">Processadors</a>
+      <a href="pages/contacte.html">Contacta'ns</a>
+      <a class="cart-link" href="pages/cistell.html">Cistell <b id="cart-count">0</b></a>
     </nav>
+  </header>
 
-    <div class="container">
-        <h1>Hugo Contreras</h1>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Setmana del hardware</span>
+        <h1>Munta el PC dels teus somnis</h1>
+        <p>Fins a un 30% de descompte en targets gràfiques i processadors.</p>
+        <a class="button" href="#categories">Veure ofertes</a>
+      </div>
+    </section>
 
-        <p>
-            Hola, aquí us deixo una petita mostra de la meva feina. Sóc estudiant de microinformàtica i xarxes a l'Institut Caparrella i la meva passió és crear pagines web.
-        </p>
+    <div class="shipping">Enviament gratuït des dels 50 €</div>
 
-        <div class="galeria home">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0526D47VLCw4xBrTSZuX96puxQoOyzwjMvW9i7HFmEg&s=10">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi7-gq-cYzt0v-5D-jk8aFkvx3vTiJiyYdmp_RkX3QIw&s=10">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWa_J3vfyfk6lMUs0DemFYEMNqNLvtnQ87LJ5qyUdFIA&s=10">
-        </div>
-        <footer>
-        <p>© 2026 Hugo Contreras</p>
-    </footer>
+    <section class="section" id="categories">
+      <h2>Categories</h2>
+      <div class="category-grid">
+        <a class="category-card" href="pages/processadors.html">
+          <div class="category-icon">CPU</div>
+          <h3>Processadors</h3>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 BitForge · Pàgina de pràctiques</footer>
+  <script src="js/store.js"></script>
 </body>
-
-
-
+</html>
